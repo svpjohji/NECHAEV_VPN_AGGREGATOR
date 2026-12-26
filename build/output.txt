@@ -1,17 +1,12 @@
-# Date/Time: 2026-12-26 / 09:07 (Moscow)
+# Date/Time: 2026-12-26 / 13:25 (Moscow)
 # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 # profile-update-interval: 1
 # Количество: 0
-# Количество: 10
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=ios#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=qq#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=safari#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=edge#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=firefox#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=ios#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20%5B%2ACIDR%5D
-vless://0587055f-356a-42fb-b78b-b872f5bedcae@nevadock.top:443?type=tcp&security=reality&sni=nevadock.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=qq#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20%5B%2ACIDR%5D
+# Количество: 5
+vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443/?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443/?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443/?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443/?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
+vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443/?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D
