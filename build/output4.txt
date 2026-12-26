@@ -1,4 +1,4 @@
-# Date/Time: 2026-12-26 / 20:55 (Moscow)
+# Date/Time: 2026-12-26 / 23:44 (Moscow)
 # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 # profile-update-interval: 1
